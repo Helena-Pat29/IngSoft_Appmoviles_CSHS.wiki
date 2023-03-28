@@ -11,3 +11,8 @@ Helena Patarroyo
 Sebastián Arango
 
 Sergio Riveros
+
+## Franja de reunión del equipo
+Lunes Hora:______
+
+## Reglas de trabajo
