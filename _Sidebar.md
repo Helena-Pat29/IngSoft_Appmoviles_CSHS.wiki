@@ -38,7 +38,7 @@
 * [Código de las historias de la iteración][codigoiteracion3]
 * [Retrospectiva][retrospectiva3]
 
-[backlog/planeacion]: https://github.com/
+[backlog/planeacion]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Blacklog---Planeaci%C3%B3n
 [diseñoUX/UI]: https://github.com/
 [retrospectiva]: https://github.com/
 [APKIteracion1]: https://github.com/
