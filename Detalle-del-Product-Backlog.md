@@ -9,5 +9,10 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 
 | HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
-| 2 | Consultar listado de Coleccionistas <br> <br><br>Crear Premio <br> <br><br> |3 <br><br><br> 8|  |
-| 3 | Consultar la información detallada de coleccionista <br> <br><br> Crear álbum <br> <br><br>|5 <br><br><br> 8  |  |
+| HU05 | Consultar listado de coleccionistas|3| Crear Datos de Prueba <br><br> Consumir API y organizar data listado coleccionistas <br><br> Construir Vista listado coleccionistas <br><br> Pruebas en Espresso |
+| | Crear Premio | 8 | Crear Datos de Prueba <br><br> Consumir API y organizar data Crear Premio <br><br> Construir Vista Crear Premio <br><br> Pruebas en Espresso | 
+
+| HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
+| --- | --- | --- | --- | 
+| 3 | Consultar la información detallada de coleccionista |5 |  |
+|  | Crear álbum | 8 | Crear Datos de Prueba <br><br> Consumir API y organizar data Crear álbum <br><br> Construir Vista Crear Álbum <br><br> Pruebas en Espresso | 
