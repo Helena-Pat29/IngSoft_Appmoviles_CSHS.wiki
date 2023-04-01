@@ -2,10 +2,10 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 
 | HU ID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
-| 1 | Consultar catálogo de álbumes|  5 | Crear Datos de Prueba <br><br> Consumir API y organizar data álbumes <br><br> Construir Vista catálogo de álbumes <br><br> Pruebas en Espresso | 
-| | Consultar la información detalla del álbum | 5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle álbumes <br><br> Construir Vista detalle álbumes <br><br> Pruebas en Espresso | 
-| | Consultar el listado de artistas | 3 | Crear Datos de Prueba <br><br> Consumir API y organizar data listado de artistas <br><br> Construir Vista listado de artistas <br><br> Pruebas en Espresso | 
-| | Consultar la información detallada de un artista | 5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle artistas <br><br> Construir Vista detalle de artistas <br><br> Pruebas en Espresso | 
+| HU01 | Consultar catálogo de álbumes|  5 | Crear Datos de Prueba <br><br> Consumir API y organizar data álbumes <br><br> Construir Vista catálogo de álbumes <br><br> Pruebas en Espresso | 
+| HU02 | Consultar la información detalla del álbum | 5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle álbumes <br><br> Construir Vista detalle álbumes <br><br> Pruebas en Espresso | 
+| HU03| Consultar el listado de artistas | 3 | Crear Datos de Prueba <br><br> Consumir API y organizar data listado de artistas <br><br> Construir Vista listado de artistas <br><br> Pruebas en Espresso | 
+| HU04 | Consultar la información detallada de un artista | 5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle artistas <br><br> Construir Vista detalle de artistas <br><br> Pruebas en Espresso | 
 
 | HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
