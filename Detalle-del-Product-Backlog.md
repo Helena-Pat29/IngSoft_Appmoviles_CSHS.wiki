@@ -2,10 +2,10 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 
 | Iteración | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
-| 1 | Consultar catálogo de álbumes <br> <br><br>  <br> <br><br>  <br> <br><br> Consultar la información detallada de un artista| 3 <br><br><br> 5 <br><br><br> 3 <br><br><br> 5 <br><br><br> | Crear Datos de Prueba <br> Consumir API y organizar data álbumes <br> Construir Vista catálogo de álbumes <br> Pruebas en Espresso <br><br><br> Crear Datos de Prueba <br> Consumir API y organizar data detalle álbumes <br> Construir Vista detalle álbumes <br> Pruebas en Espresso <br><br><br> Crear Datos de Prueba <br> Consumir API y organizar data listado de artistas <br> Construir Vista listado de artistas <br> Pruebas en Espresso <br><br><br> Crear Datos de Prueba <br> Consumir API y organizar data detalle artistas <br> Construir Vista detalle de artistas <br> Pruebas en Espresso| 
-| | Consultar la información detalla del álbum | --- | --- | 
-| | Consultar el listado de artistas | --- | --- | 
-| | Consultar la información detalla del álbum | --- | --- | 
+| 1 | Consultar catálogo de álbumes|  5 | Crear Datos de Prueba <br> Consumir API y organizar data álbumes <br> Construir Vista catálogo de álbumes <br> Pruebas en Espresso <br><br><br>  <br><br><br>  <br><br><br> | 
+| | Consultar la información detalla del álbum | 5 | Crear Datos de Prueba <br> Consumir API y organizar data detalle álbumes <br> Construir Vista detalle álbumes <br> Pruebas en Espresso | 
+| | Consultar el listado de artistas | 3 | Crear Datos de Prueba <br> Consumir API y organizar data listado de artistas <br> Construir Vista listado de artistas <br> Pruebas en Espresso | 
+| | Consultar la información detallada de un artista | 5 | Crear Datos de Prueba <br> Consumir API y organizar data detalle artistas <br> Construir Vista detalle de artistas <br> Pruebas en Espresso | 
 
 | Iteración | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
