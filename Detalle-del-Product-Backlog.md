@@ -3,6 +3,5 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 | Iteración | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
 | 1 | Consultar catálogo de álbumes <br> <br><br> Consultar la información detalla del álbum <br> <br><br> Consultar el listado de artistas <br> <br><br> Consultar la información detallada de un artista| 3 <br><br><br> 5 <br><br><br> 3 <br><br><br> 5 <br><br><br> | Crear Datos de Prueba <br> Creación de la funcionalidad en el front <br><br> Crear Datos de Prueba <br> Creación de la funcionalidad en el front | 
-| 2 | Consultar listado de Coleccionistas <br> <br><br> |Crear Premio <br> <br><br> |3 <br><br><br> 8|  |
-
+| 2 | Consultar listado de Coleccionistas <br> <br><br>Crear Premio <br> <br><br> |3 <br><br><br> 8|  |
 | 3 | Consultar la información detallada de coleccionista <br> <br><br> Crear álbum <br> <br><br>|5 <br><br><br> 8  |  |
