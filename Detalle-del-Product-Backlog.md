@@ -28,7 +28,7 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 | HU07 | Consultar la información detallada de coleccionista |5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle de coleccionista <br><br> Construir Vista Detalle Coleccionista <br><br> Pruebas en Espresso |
 | HU08 | Crear álbum | 8 | Crear Datos de Prueba <br><br> Consumir API y organizar data Crear álbum <br><br> Construir Vista Crear Álbum <br><br> Pruebas en Espresso | 
 
-Actividades Transversales Ultima Iteración
+### Actividades Transversales Ultima Iteración
 * Pruebas de reconocimiento aleatorias y de exploración 
 * Revisión de accesibilidad
 * Reporte de Defectos
