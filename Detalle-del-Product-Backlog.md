@@ -14,5 +14,5 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 
 | HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
-| 3 | Consultar la información detallada de coleccionista |5 |  |
+| 3 | Consultar la información detallada de coleccionista |5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle de coleccionista <br><br> Construir Vista Detalle Coleccionista <br><br> Pruebas en Espresso |
 |  | Crear álbum | 8 | Crear Datos de Prueba <br><br> Consumir API y organizar data Crear álbum <br><br> Construir Vista Crear Álbum <br><br> Pruebas en Espresso | 
