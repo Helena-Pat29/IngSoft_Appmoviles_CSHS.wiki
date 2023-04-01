@@ -13,6 +13,6 @@ Sebastián Arango
 Sergio Riveros
 
 ## Franja de reunión del equipo
-Lunes Hora:______
+Lunes Hora: 8:00 pm
 
 ## Reglas de trabajo
