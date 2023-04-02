@@ -3,6 +3,7 @@
 * [Backlog / Planeación][backlog/planeacion]
 * [Diseño UX/UI][diseñoUX/UI]
 * [Retrospectiva][retrospectiva]
+* [Acta reunión de equipo Semana 1][actasemana1]
 ## Sprint 1
 * [APK Iteración 1][APKIteracion1]
 * [Diseño Arquitectónico][diseñoarquitectonico1]
@@ -41,6 +42,7 @@
 [backlog/planeacion]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Blacklog---Planeaci%C3%B3n
 [diseñoUX/UI]: https://github.com/
 [retrospectiva]: https://github.com/
+[actasemana1]:https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/75f767ca4b4b63909199f8bf14903d6d015eab21/Acta%20reuni%C3%B3n%20de%20equipo%20semana%201.docx
 [APKIteracion1]: https://github.com/
 [diseñoarquitectonico1]: https://github.com/
 [estragiapruebas1]: https://github.com/
