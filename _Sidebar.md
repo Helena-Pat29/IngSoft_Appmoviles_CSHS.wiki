@@ -1,7 +1,7 @@
 # Contenido
 ## Inception
 * [Backlog / Planeación][backlog/planeacion]
-* [Diseño UX/UI][diseño UX/UI]
+* [Diseño UX/UI][diseñoUX-UI]
 * [Retrospectiva][retrospectiva]
 * [Acta reunión de equipo Semana 1][actasemana1]
 ## Sprint 1
