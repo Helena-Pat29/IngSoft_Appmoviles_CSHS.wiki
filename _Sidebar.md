@@ -4,7 +4,7 @@
 * [Backlog & Planeación](Blacklog-&-Planeación)
 * [Diseño UI/UX](Diseño-UI-UX)
 * [Retrospectiva](Retrospectiva)
-* [Acta reunión de equipo Semana 1](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/75f767ca4b4b63909199f8bf14903d6d015eab21/Acta%20reuni%C3%B3n%20de%20equipo%20semana%201.docx)
+* [Actas de reunión de equipo](Actas)
 ## Sprint 1
 * [APK Iteración 1]()
 * [Diseño Arquitectónico]()
