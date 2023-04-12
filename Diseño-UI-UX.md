@@ -15,13 +15,13 @@ En el siguiente link de Figma se puede ver como es la navegacion para las histor
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/22594624/231331881-c9efc694-57c2-4cf4-998f-33c9c385c0af.png">
 
 ## HU005 - Consultar Listado de Coleccionistas
-![image](https://user-images.githubusercontent.com/111322573/231525193-b74fa37e-c771-4aaa-932d-ec3211c0e68e.png)
+<img width="458" alt="image" src="https://user-images.githubusercontent.com/111322573/231525193-b74fa37e-c771-4aaa-932d-ec3211c0e68e.png">
 
 ## HU006 - Crear Premio
 <img width="442" alt="image" src="https://user-images.githubusercontent.com/22594624/231347608-b47f3b3f-ff20-4421-afca-0815887590e6.png">
 
 ## HU007 - Consultar la información detallada de coleccionista
-![image](https://user-images.githubusercontent.com/111322573/231526195-a110e103-3369-4142-a890-98cd0929f622.png)
+<img width="458" alt="image" src="https://user-images.githubusercontent.com/111322573/231526195-a110e103-3369-4142-a890-98cd0929f622.png">
 
 ## HU008 - Crear álbum
 <img width="458" alt="image" src="https://user-images.githubusercontent.com/22594624/231347662-ebd62893-4f33-4af9-bc63-ceaab69d9b4d.png">
