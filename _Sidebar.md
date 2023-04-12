@@ -4,7 +4,7 @@
 * [Backlog & Planeación](Blacklog-&-Planeación)
 * [Diseño UI/UX](Diseño-UI-UX)
 * [Retrospectiva](Retrospectiva)
-* [Actas de reunión de equipo](Actas)
+* [Actas de reunión de equipo](Actas-de-reunión-de-equipo)
 ## Sprint 1
 * [APK Iteración 1]()
 * [Diseño Arquitectónico]()
