@@ -1,7 +1,7 @@
 # Contenido
 * [Home](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki)
 ## Inception
-* [Backlog & Planeación][Blacklog-&-Planeación]
+* [Backlog & Planeación][backlog/planeacion]
 * [Diseño UX/UI][Diseño UX/UI]
 * [Retrospectiva][retrospectiva]
 * [Acta reunión de equipo Semana 1][actasemana1]
@@ -40,7 +40,7 @@
 * [Código de las historias de la iteración][codigoiteracion3]
 * [Retrospectiva][retrospectiva3]
 
-[backlog/planeacion]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Blacklog---Planeaci%C3%B3n
+[backlog/planeacion]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Blacklog-&-Planeación
 [Diseño UX/UI]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Dise%C3%B1o-UX-UI
 [retrospectiva]: https://github.com/
 [actasemana1]:https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/75f767ca4b4b63909199f8bf14903d6d015eab21/Acta%20reuni%C3%B3n%20de%20equipo%20semana%201.docx
