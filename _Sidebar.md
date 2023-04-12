@@ -1,5 +1,5 @@
 # Contenido
-* [Inicio](wiki)
+* [Inicio](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki)
 ## Inception
 * [Backlog / Planeación][backlog/planeacion]
 * [Diseño UX/UI][Diseño UX/UI]
