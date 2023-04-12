@@ -1,3 +1,5 @@
+## Versión Móvil de Vinilos
+
 El equipo decidió que las siguientes 8 historias de usuarios conformarán el MVP (Minimum Viable Product):
 
 * HU01 - Consultar catálogo de álbumes
