@@ -1,7 +1,7 @@
 A continuación se presentan las historias de usuario seleccionadas para el backlog del proyecto. Adicionalmente se incluyen los puntos de historia asignados a cada una y el listado detalle del listado de tareas correspondiente.
 
 # Iteración 1
-| HU ID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
+| HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
 | --- | --- | --- | --- | 
 | HU01 | Consultar catálogo de álbumes|  5 | Crear Datos de Prueba <br><br> Consumir API y organizar data álbumes <br><br> Construir Vista catálogo de álbumes <br><br> Pruebas en Espresso | 
 | HU02 | Consultar la información detalla del álbum | 5 | Crear Datos de Prueba <br><br> Consumir API y organizar data detalle álbumes <br><br> Construir Vista detalle álbumes <br><br> Pruebas en Espresso | 
@@ -10,7 +10,6 @@ A continuación se presentan las historias de usuario seleccionadas para el back
 
 ### Actividades Transversales Primer Iteración
 * Reporte de Defectos
-
 
 # Iteración 2
 | HUID | Historia de Usuario |Puntos de Historia de Usuario |Tareas a ejecutar |
