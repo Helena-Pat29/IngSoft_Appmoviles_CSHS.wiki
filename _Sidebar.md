@@ -42,7 +42,7 @@
 
 [backlog/planeacion]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Blacklog-&-Planeación
 [Diseño UI/UX]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Diseño-UI-UX
-[retrospectiva]: https://github.com/
+[retrospectiva]: https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Retrospectiva
 [actasemana1]:https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/75f767ca4b4b63909199f8bf14903d6d015eab21/Acta%20reuni%C3%B3n%20de%20equipo%20semana%201.docx
 [APKIteracion1]: https://github.com/
 [diseñoarquitectonico1]: https://github.com/
