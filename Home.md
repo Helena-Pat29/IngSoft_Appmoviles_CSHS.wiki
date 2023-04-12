@@ -9,7 +9,7 @@ MISW4203_ 2023_12
 * Sergio Riveros
 
 ## Franja de reunión del equipo
-* Lunes Hora: 8:00 pm COT
+* Lunes, 8:00 pm COT
 
 ## Reglas de trabajo
 * Los integrantes deben estar disponibles en los horarios acordados para las reuniones.
