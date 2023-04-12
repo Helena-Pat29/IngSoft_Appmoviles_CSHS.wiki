@@ -1,6 +1,6 @@
 # Wireframes navegable para HUs propuestas
 
-En el siguiente link de Figma se puede ver como es la navegacion para las historias de usuario: [Wireframe Figma](https://www.figma.com/proto/yeNNY10ghe8FcsinpUsdYV/Moviles?page-id=0%3A1&node-id=24-68&viewport=934%2C471%2C0.7&scaling=scale-down&starting-point-node-id=24%3A68)
+En el siguiente link de Figma se puede ver como es la navegacion para las historias de usuario: [Wireframe navegable](https://www.figma.com/proto/yeNNY10ghe8FcsinpUsdYV/Moviles?page-id=0%3A1&node-id=24-68&viewport=934%2C471%2C0.7&scaling=scale-down&starting-point-node-id=24%3A68)
 
 ## HU001
 ![Screen Shot 2023-04-09 at 1 20 50 PM](https://user-images.githubusercontent.com/111473011/230789856-1987ad59-4da1-4d43-b86e-5036cdce613b.png)
