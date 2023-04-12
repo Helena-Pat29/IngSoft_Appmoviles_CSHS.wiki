@@ -1,7 +1,7 @@
 # Contenido
 * [Home](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki)
 ## Inception
-* [Backlog & Planeación][backlog/planeacion]
+* [Backlog & Planeación][backlog-&-planeacion]
 * [Diseño UX/UI][Diseño UX/UI]
 * [Retrospectiva][retrospectiva]
 * [Acta reunión de equipo Semana 1][actasemana1]
