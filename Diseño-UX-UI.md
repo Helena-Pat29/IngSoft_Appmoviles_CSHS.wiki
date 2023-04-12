@@ -1,4 +1,4 @@
-# Wireframes navegable para HUs propuestas
+# Wireframes para las HUs propuestas
 
 En el siguiente link de Figma se puede ver como es la navegacion para las historias de usuario: [Wireframe navegable](https://www.figma.com/proto/yeNNY10ghe8FcsinpUsdYV/Moviles?page-id=0%3A1&node-id=24-68&viewport=934%2C471%2C0.7&scaling=scale-down&starting-point-node-id=24%3A68)
 
