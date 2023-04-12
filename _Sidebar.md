@@ -1,4 +1,5 @@
 # Contenido
+* [Inicio](wiki)
 ## Inception
 * [Backlog / Planeación][backlog/planeacion]
 * [Diseño UX/UI][Diseño UX/UI]
