@@ -20,3 +20,5 @@ Comunicación Colaboración Ética Calidad de trabajo
 * Ética: Los integrantes del equipo deben respetar las opiniones de los compañeros. El casos donde se tengan diferentes puntos de vista, las opiniones deben ser compartidas manteniendo el respeto por las opiniones contrarias.
 
 ## Metodología de trabajo en equipo
+El equipo ha definido el horario de 8:00pm los días Lunes para revisar las asignaciones de la semana y distribuir las tareas de los miembros del equipo.
+Las reuniones se realizarán a través de Slack y se realizará un acta donde quede consignado los temas discutidos durante la reunión y la asignación de responsabilidades. En el transcurso de la semana se realizará una segunda reunión cuyo horario dependerá de la disponibilidad del equipo para poder socializar los avances y dar a conocer posibles bloqueos. Finalmente, una vez se tenga el trabajo de la semana completo se hará una validación del cumplimiento de los items dado en la rubrica de la actividad y posteriormente la actividad será enviada a través de la plataforma coursera.
