@@ -1,4 +1,4 @@
-* [Descripción de priorización del Backlog][Descripción-de-priorización-del-Backlog]
+* [Descripción de priorización del Backlog](Descripción-de-priorización-del-Backlog)
 * [Detalle del Product Backlog][detallebacklog]
 
 
