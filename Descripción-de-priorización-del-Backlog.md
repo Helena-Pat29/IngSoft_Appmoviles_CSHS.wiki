@@ -26,3 +26,6 @@ El trabajo a desarrollar en cada sprint ha sido distribuido de forma que al term
 **Historias a desarrollar en el sprint 3:**
 * HU07 - Consultar la información detallada de coleccionista
 * HU08 - Crear álbum
+
+## Herramienta usada para asignar puntos de historia
+En la reunión de equipo, se hizo uso de la estrategia de Planning Poker para asignar los puntos de historia de usuario de cada una de las historias incluidas en el backlog. Como parte de esta actividad, inicialmente de seleccionó una historia base teniendo en cuenta que debía ser una historia de complejidad media. Posteriormente, definimos las tareas requeridas para completar dicha tarea. Teniendo en cuenta el esfuerzo requerido y los puntos de historia de usuario asignados a la tarea base continuamos con la asignación de los puntos de historia de usuario de las demás historias del backlog.
