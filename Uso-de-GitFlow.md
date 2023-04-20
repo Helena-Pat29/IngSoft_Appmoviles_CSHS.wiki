@@ -33,8 +33,6 @@ Actualizar el status de los issues de manera que todo el equipo pueda conocer el
 
 Implementar la técnica *Squash and merge* para mantener un historial de commits limpio.  
 
-Removing finished branches ensures that the list of branches shows only work in progress. ¿?
-
 
 
 
