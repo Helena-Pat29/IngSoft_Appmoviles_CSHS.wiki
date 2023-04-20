@@ -21,11 +21,11 @@ Fix/*name*
 ![image](https://user-images.githubusercontent.com/111322573/233474230-1b58cdbf-6ca2-4de0-9394-b717fb207ae5.png)
 
 
-Tener en cuenta:
+## Tener en cuenta
 
 Procurar que los issues creados correspondan a items de trabajo que se deben desarrollar en un tiempo no mayor a una semana.
 
-Reponsabilidades del Equipo:
+## Reponsabilidades del Equipo
 
 Integración de cambios en el código mediante Pull Requests.  
 
