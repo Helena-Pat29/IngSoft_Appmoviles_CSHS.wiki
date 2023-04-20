@@ -1,8 +1,8 @@
 Para la realización de este proyecto se trabajará sobre las siguientes ramas:
 * Ramas Principales:
-> > Main
-> > Develop
+Main
+Develop
 * Ramas Secundarias
-> > Feature/<name>
-> > Fix/<name>
+Feature/<name>
+Fix/<name>
 
