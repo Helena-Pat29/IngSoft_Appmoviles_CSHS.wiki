@@ -15,7 +15,7 @@
 * [Inventario]()
 * [Script/Casos de prueba en Espresso]()
 * [Reportes de defectos]()
-* [Código de las historias de la iteración](Codigo-de-las-historias-de-la-Iteracion)
+* [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
 * [Retrospectiva]()
 ## Sprint 2
 * [APK Iteración 2]()
