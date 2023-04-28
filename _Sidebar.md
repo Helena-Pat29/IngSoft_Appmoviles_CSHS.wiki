@@ -7,7 +7,7 @@
 * [Actas de reunión de equipo](Actas-de-reunión-de-equipo)
 ## Sprint 1
 * [Uso de GitFlow](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Uso-de-GitFlow)
-* [Actas de reunión de equipo]()
+* [Actas de reunión de equipo](Actas-reuniones-Sprint-1)
 * [APK Iteración 1]()
 * [Diseño Arquitectónico]()
 * [Estrategia de Pruebas]()
