@@ -1,0 +1,4 @@
+A continuación, se presentan las actas de las reuniones que se llevan a cabo cada semana entre los 4 integrantes del equipo. Cada link, redirige al documento cargado en el repositorio, se sugiere descargarlo para su revisión. Los archivos están en formato .docx (abrir con Microsoft Word, local o web).
+
+- Semana 3: [Acta reunión semana 3](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/main/Acta%20reuni%C3%B3n%20de%20equipo%20semana%203.docx)
+- Semana 4: [Acta reunión semana 4](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/de8e75fcc40852f029271d532c253be7ceec3bb3/Acta%20reuni%C3%B3n%20de%20equipo%20semana%204.docx)
