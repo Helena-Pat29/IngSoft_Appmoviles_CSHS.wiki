@@ -1,4 +1,4 @@
-Historias a desarrollar en el sprint 1:
+Historias desarrolladas en el Sprint 1:
 
 HU01 - Consultar catálogo de álbumes
 HU02 - Consultar la información detalla del álbum
