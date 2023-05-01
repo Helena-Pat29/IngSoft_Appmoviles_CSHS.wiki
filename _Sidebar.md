@@ -8,13 +8,13 @@
 ## Sprint 1
 * [Uso de GitFlow](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Uso-de-GitFlow)
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-1)
-* [APK Iteración 1]()
-* [Diseño Arquitectónico]()
-* [Estrategia de Pruebas]()
+* [APK Iteración 1](APK-Sprint-1)
+* [Diseño Arquitectónico](Diseño-arquitectónico)
+* [Estrategia de Pruebas](Estrategia-pruebas)
 ### Artefactos de prueba
-* [Inventario]()
+* [Inventario de pruebas](Inventario-de-pruebas)
 * [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso)
-* [Reportes de defectos]()
+* [Reportes de defectos](Reporte-de-defectos)
 * [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
 * [Retrospectiva]()
 ## Sprint 2
