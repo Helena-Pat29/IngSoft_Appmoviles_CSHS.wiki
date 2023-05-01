@@ -7,4 +7,4 @@
 
 ### Link a Release:
 
-INSERTAR ACA LINK A RELEASE
+[Link tag de release para Sprint 1](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/releases/tag/iteracion_1)
