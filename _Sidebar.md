@@ -16,7 +16,7 @@
 * [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso)
 * [Reportes de defectos](Reporte-de-defectos)
 * [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
-* [Retrospectiva]()
+* [Retrospectiva](Retrospectiva-Sprint-1)
 ## Sprint 2
 * [APK Iteración 2]()
 * [Diseño Arquitectónico]()
