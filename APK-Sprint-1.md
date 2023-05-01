@@ -2,4 +2,4 @@ A continuación, se entrega el archivo APK listo para instalar en los dispositiv
 
 Este archivo contiene el desarrollo de las funcionalidades destinadas para el Sprint 1.
 
-- APK Sprint 1: 
+- APK Sprint 1: [APK listo para instalar](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/main/documentacion/app-debug-sprint-1.apk)
