@@ -1,5 +1,7 @@
 # Pruebas con Espresso
 
+Tener en cuenta que al no ser obligatoria la entrega con espresso se agrego una cobertura inicial pero que se espera mejorar en el siguiente sprint, fue una forma de empezar a familiarizarnos con la herramienta y obtener feedback
+
 ## Archivos de prueba
 1. LayoutTest.kt: Este archivo contiene pruebas para comprobar si los elementos de diseño son visibles y se muestran correctamente.
 1. ListarAlbumTest.kt: Este archivo contiene pruebas para verificar la navegación entre Lista Albumes y la lista de albumes en las pantallas de la aplicación.
