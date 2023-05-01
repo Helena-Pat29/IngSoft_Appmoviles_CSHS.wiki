@@ -13,7 +13,7 @@
 * [Estrategia de Pruebas]()
 ### Artefactos de prueba
 * [Inventario]()
-* [Script/Casos de prueba en Espresso]()
+* [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso)
 * [Reportes de defectos]()
 * [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
 * [Retrospectiva]()
