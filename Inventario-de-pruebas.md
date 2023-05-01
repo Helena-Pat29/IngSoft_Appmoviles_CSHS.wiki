@@ -1,3 +1,3 @@
-A continuación, se presenta el documento del inventario de pruebas realizado en el sprint 1. Se sugiere descargarlo para su revisión. El archivo está en formato .docx (abrir con Microsoft Word, local o web).
+A continuación, se presenta el documento del inventario de pruebas realizado en el sprint 1. Se sugiere descargarlo para su revisión. El archivo está en formato .xlsx(abrir con Microsoft Word, local o web).
 
-- Documento inventario de pruebas:
+- [Documento Inventario Pruebas Iteracion 1](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/2eca210f925d2d62767a45c2ebc65be6368e192b/documentacion/Inventario_Pruebas_Manuales_Iteracion1.xlsx)
