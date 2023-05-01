@@ -1,3 +1,1 @@
-A continuación, se presenta el documento de reporte de defectos realizado en el sprint 1. Se sugiere descargarlo para su revisión. El archivo está en formato .docx (abrir con Microsoft Word, local o web).
-
-- Documento reporte de defectos:
+- [DEF01_DEF01_Espacio en blanco entre los albumes del detalle de artista](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/issues/43)
