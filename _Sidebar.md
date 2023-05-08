@@ -17,6 +17,7 @@
 * [Reportes de defectos](Reporte-de-defectos)
 * [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
 * [Retrospectiva](Retrospectiva-Sprint-1)
+* [Burndown Chart](Burndown-Chart-Sprint-1)
 ## Sprint 2
 * [APK Iteración 2]()
 * [Diseño Arquitectónico]()
