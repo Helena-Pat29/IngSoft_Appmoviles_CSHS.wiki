@@ -22,6 +22,8 @@
 * [APK Iteración 2]()
 * [Diseño Arquitectónico]()
 * [Estrategia de Pruebas]()
+* [Micro-optimizaciones realizadas]()
+* [Reporte de Perfilamiento de la Applicación]()
 ### Artefactos de prueba
 * [Inventario]()
 * [Script/Casos de prueba en Espresso]()
