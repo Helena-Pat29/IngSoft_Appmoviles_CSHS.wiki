@@ -21,7 +21,7 @@
 ## Sprint 2
 * [APK Iteración 2]()
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-2)
-* [Diseño Arquitectónico]()
+* [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-2)
 * [Estrategia de Pruebas]()
 * [Micro-optimizaciones realizadas]()
 * [Reporte de Perfilamiento de la Applicación]()
