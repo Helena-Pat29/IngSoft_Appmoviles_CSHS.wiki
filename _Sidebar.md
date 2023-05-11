@@ -20,7 +20,7 @@
 * [Burndown Chart](Burndown-Chart-Sprint-1)
 ## Sprint 2
 * [APK Iteración 2]()
-* [Actas de reunión de equipo]()
+* [Actas de reunión de equipo](Actas-reuniones-Sprint-2)
 * [Diseño Arquitectónico]()
 * [Estrategia de Pruebas]()
 * [Micro-optimizaciones realizadas]()
