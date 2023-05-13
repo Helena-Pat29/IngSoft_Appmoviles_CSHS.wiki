@@ -27,7 +27,7 @@
 * [Reporte de Perfilamiento de la Applicación]()
 ### Artefactos de prueba
 * [Inventario]()
-* [Script/Casos de prueba en Espresso]()
+* [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso-sprint2)
 * [Reportes de defectos]()
 * [Análisis de desempeño]()
 * [Código de las historias de la iteración]()
