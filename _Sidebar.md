@@ -31,6 +31,7 @@
 * [Reportes de defectos]()
 * [Análisis de desempeño]()
 * [Código de las historias de la iteración]()
+* [Reflexión de la estimación de la iteración 1](Reflexión-de-estimación-de-iteración-1)
 * [Retrospectiva]()
 ## Sprint 3
 * [APK Iteración 3]()
