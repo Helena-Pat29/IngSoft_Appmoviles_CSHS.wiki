@@ -25,13 +25,13 @@
 * [Estrategia de Pruebas]()
 * [Micro-optimizaciones realizadas]()
 * [Reporte de Perfilamiento de la Applicación]()
+* [Reflexión de la estimación de la iteración 1](Reflexión-de-estimación-de-iteración-1)
 ### Artefactos de prueba
 * [Inventario]()
 * [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso-sprint2)
 * [Reportes de defectos]()
 * [Análisis de desempeño]()
 * [Código de las historias de la iteración]()
-* [Reflexión de la estimación de la iteración 1](Reflexión-de-estimación-de-iteración-1)
 * [Retrospectiva]()
 ## Sprint 3
 * [APK Iteración 3]()
