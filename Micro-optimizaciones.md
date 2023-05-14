@@ -13,6 +13,8 @@
 ### 2. Lint y Refactoring   
 
 Se realizaron cambios sobre el código una vez que se hizo la inspección del código a través de la herramienta que ofrece Android Studio. La inspección del código arrojó warnings sobre archivos que contenían fragmentos de código sin utilizar y archivos incompatibles con la versión de la aplicación. 
+
+
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/596f9556-16be-4798-9cad-3f3503c12230)
 
 Adicionalmente se hizo una inspección de forma manual en todos los archivos del proyecto y se eliminaron imports sin usar, fragmentos de código comentado y funciones que no tenían ningún llamado. El detalle de el refactor se puede consultar en el siguiente link, correspondiente al Pull Request 
@@ -22,7 +24,7 @@ https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/pull/48/files
 
 ### 3. Buenas prácticas consumo de memoria 
 
-Cache Manager 
+**Cache Manager **
 
 Con la nueva implementación de la cache manager antes de realizar la petición del NetworkServiceAdapter, comprobamos si los datos ya están disponibles en la caché. Si lo están, los devolvemos inmediatamente. Si no, hacemos la petición de red como siempre, pero también almacenamos la respuesta en la caché antes de devolverla. 
 
