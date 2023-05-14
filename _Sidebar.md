@@ -30,7 +30,6 @@
 * [Inventario](Inventario-de-pruebas-2)
 * [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso-sprint2)
 * [Reportes de defectos](Reporte-de-defectos-2)
-* [Análisis de desempeño](Análisis-de-desempeño)
 * [Código de las historias de la iteración](Código-de-las-historias-de-la-iteración-2)
 * [Retrospectiva](Retrospectiva-2)
 ## Sprint 3
