@@ -6,3 +6,4 @@
 
 ## Diagrama de Paquetes
 
+![Diagrama Paquetes Final](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/a378e85a-da0f-41ff-a06d-8a3457968195)
