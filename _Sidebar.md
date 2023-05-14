@@ -22,7 +22,7 @@
 * [APK Iteración 2](APK-Sprint-2)
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-2)
 * [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-2)
-* [Estrategia de Pruebas](Estrategia-pruebas-2)
+* [Estrategia de Pruebas](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/5adad1876ec3a48d038d47359b989531743c3993/documentacion/Estrategia%20Pruebas_Iteraci%C3%B3n2.pdf)
 * [Micro-optimizaciones realizadas](Micro-optimizaciones)
 * [Reporte de Perfilamiento de la Aplicación](Reporte-de-perfilamiento-de-la-aplicación)
 * [Reflexión de la estimación de la iteración 1](Reflexión-de-estimación-de-iteración-1)
