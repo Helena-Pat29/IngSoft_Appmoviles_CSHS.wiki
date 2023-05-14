@@ -24,7 +24,7 @@ https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/pull/48/files
 
 ### 3. Buenas prácticas consumo de memoria 
 
-**Cache Manager **
+**Cache Manager**
 
 Con la nueva implementación de la cache manager antes de realizar la petición del NetworkServiceAdapter, comprobamos si los datos ya están disponibles en la caché. Si lo están, los devolvemos inmediatamente. Si no, hacemos la petición de red como siempre, pero también almacenamos la respuesta en la caché antes de devolverla. 
 
