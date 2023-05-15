@@ -5,4 +5,4 @@
 
 ### Link a Release:
 
-[Link tag de release para Sprint 2]()
+[Link tag de release para Sprint 2](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/releases/tag/release)
