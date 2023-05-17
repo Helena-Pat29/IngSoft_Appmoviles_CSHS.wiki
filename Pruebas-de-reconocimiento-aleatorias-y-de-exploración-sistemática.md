@@ -1,9 +1,11 @@
 A continuación, se presentan las pruebas Robo realizadas con Firebase para la aplicación, utilizando el APK generado por Debug:
 
-- Pruebas de reconocimiento en la interfaz de la aplicación móvil:
-[Artefactos de prueba - Bucket "test-lab-zvp04affy965a-jkt5tjsam4k30"](https://console.cloud.google.com/storage/browser/test-lab-zvp04affy965a-jkt5tjsam4k30/web-build_20230517_fyzp/redfin-30-en_US-portrait;tab=objects?authuser=0&prefix=&forceOnObjectsSortingFiltering=false)
+- Pruebas de reconocimiento:
+[Artefactos de prueba](https://console.cloud.google.com/storage/browser/test-lab-zvp04affy965a-jkt5tjsam4k30/web-build_20230517_fyzp/redfin-30-en_US-portrait;tab=objects?authuser=0&prefix=&forceOnObjectsSortingFiltering=false)
 
-### Bucket
+### Bucket 
+El nombre del Bucket es "test-lab-zvp04affy965a-jkt5tjsam4k30".
+
 <img width="1283" alt="image" src="https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/22594624/3b41f36f-a2fb-4db5-b8b4-c01a2ac692e2">
 
 ### Pruebas Robo en Firebase
