@@ -39,7 +39,7 @@
 ### Artefactos de prueba
 * [Inventario]()
 * [Script/Casos de prueba en Espresso]()
-* [Pruebas de reconocimiento aleatorias y de exploración sistemática]()
+* [Pruebas de reconocimiento aleatorias y de exploración sistemática](Pruebas-de-reconocimiento-aleatorias-y-de-exploración-sistemática)
 * [Revisión de Accesibilidad]()
 * [Reportes de defectos]()
 * [Análisis de desempeño]()
