@@ -34,7 +34,8 @@
 * [Retrospectiva](Retrospectiva-2)
 ## Sprint 3
 * [APK Iteración 3]()
-* [Diseño Arquitectónico]()
+* [Actas de reunión de equipo]()
+* [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-3)
 * [Estrategia de Pruebas]()
 ### Artefactos de prueba
 * [Inventario]()
