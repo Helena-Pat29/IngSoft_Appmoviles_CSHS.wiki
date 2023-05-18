@@ -32,11 +32,13 @@
 * [Reportes de defectos](Reporte-Defectos-Sprint-2)
 * [Código de las historias de la iteración](Código-de-las-historias-de-la-iteración-2)
 * [Retrospectiva](Retrospectiva-Sprint-2)
+* [Burndown Chart]()
 ## Sprint 3
 * [APK Iteración 3]()
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-3)
 * [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-3)
 * [Estrategia de Pruebas]()
+* [Reflexión de la estimación de la iteración 2]()
 ### Artefactos de prueba
 * [Inventario]()
 * [Script/Casos de prueba en Espresso]()
