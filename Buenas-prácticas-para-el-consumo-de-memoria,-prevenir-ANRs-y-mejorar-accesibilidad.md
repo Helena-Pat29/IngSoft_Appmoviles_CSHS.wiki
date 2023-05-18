@@ -1,0 +1,1 @@
+## Buenas prácticas para el consumo de memoria, prevenir ANRs y mejorar accesibilidad
