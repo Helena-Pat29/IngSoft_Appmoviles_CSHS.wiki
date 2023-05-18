@@ -38,6 +38,7 @@
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-3)
 * [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-3)
 * [Micro-optimizaciones Sprint 3](Micro-Optimizaciones-Sprint-3)
+* [Buenas prácticas para el consumo de memoria, prevenir ANRs y mejorar accesibilidad](Buenas-prácticas-para-el-consumo-de-memoria,-prevenir-ANRs-y-mejorar-accesibilidad)
 * [Estrategia de Pruebas]()
 * [Reflexión de la estimación de la iteración 2]()
 ### Artefactos de prueba
