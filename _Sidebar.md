@@ -39,8 +39,8 @@
 * [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-3)
 * [Micro-optimizaciones Sprint 3](Micro-Optimizaciones-Sprint-3)
 * [Buenas prácticas para el consumo de memoria, prevenir ANRs y mejorar accesibilidad](Buenas-prácticas-para-el-consumo-de-memoria,-prevenir-ANRs-y-mejorar-accesibilidad)
-* [Reporte del Perfilamiento de la Aplicación]
-* [Reporte del Análisis de Accesibilidad de la Aplicación]
+* [Reporte del Perfilamiento de la Aplicación]()
+* [Reporte del Análisis de Accesibilidad de la Aplicación]()
 * [Estrategia de Pruebas]()
 * [Reflexión de la estimación de la iteración 2]()
 ### Artefactos de prueba
