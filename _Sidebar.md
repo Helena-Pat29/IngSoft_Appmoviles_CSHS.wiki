@@ -37,6 +37,7 @@
 * [APK Iteración 3]()
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-3)
 * [Diseño Arquitectónico](Diseño-arquitectónico-Sprint-3)
+* [Micro-optimizaciones Sprint 3](Micro-Optimizaciones-Sprint-3)
 * [Estrategia de Pruebas]()
 * [Reflexión de la estimación de la iteración 2]()
 ### Artefactos de prueba
