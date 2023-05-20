@@ -19,3 +19,12 @@ Luego de haberlo instalado, se ejecuta el siguiente comando para iniciar la prue
 adb shell monkey -p com.example.vynils -v 100
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/17ed4e33-be7a-4f45-8201-61d8aae5b4f4)
+
+## Resultados 
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/d0f04a5a-f397-4318-908f-34cda149ef98)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/a4b1f476-789b-4a10-ae74-59350393be60)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/b5690f6a-b761-4d3b-b405-821ce86d497e)
+
