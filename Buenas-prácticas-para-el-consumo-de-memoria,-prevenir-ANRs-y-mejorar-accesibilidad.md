@@ -30,3 +30,5 @@ De acuerdo con la estrategia formulada por el equipo se determinó que la implem
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/c2f8761f-0abf-497d-86f5-4754e4093bbe)
 
+
+## Mejoras a Accesibilidad
