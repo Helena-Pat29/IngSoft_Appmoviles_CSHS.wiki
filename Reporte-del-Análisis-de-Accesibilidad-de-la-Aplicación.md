@@ -7,6 +7,8 @@ Como se puede evidenciar en la imagen de abajo, al momento de correr el APK en l
 
 Luego de resolver todos los issues de accesibilidad, se vuelve a correr el análisis del APK en la herramienta, y el resultado es que no se tienen problemas de accesibilidad. En la imagen de abajo se puede evidenciar el resultado.
 
+<img width="1278" alt="image" src="https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/22594624/4cecc946-c192-4cf8-82e7-33004eab4348">
+
 ### Accesibilidad resultado inspección de código (IDE Android Studio):
 Como se puede evidenciar en la imagen de abajo, luego de inspeccionar el código utilizando la funcionalidad del IDE (Code -> Inspect Code -> Analyze), dentro de los resultados no se encuentran errores o advertencias relacionados a la accesibilidad de la aplicación.
 
