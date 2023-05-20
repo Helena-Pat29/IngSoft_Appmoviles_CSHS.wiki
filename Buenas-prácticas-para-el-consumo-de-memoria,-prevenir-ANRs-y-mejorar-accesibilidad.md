@@ -14,3 +14,19 @@ Es importante tener en cuenta que estrategia de almacenamiento en caché sólo a
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/569069f2-ce6b-465c-8098-cc52ed93d672)
 
+## Implementación de Corrutinas para prevenir ANRs
+
+De acuerdo con la estrategia formulada por el equipo se determinó que la implementación de corrutinas se realizaría en en las tareas encargadas de consumo de datos del API. A continuación, se presentan algunos fragmentos de código donde se evidencia esta implementación. 
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/097b3116-88fc-4d9d-9b7f-6f811ec55872)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/fcbb1745-b607-4b97-a35d-11a3ea30ea38)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/e422ef4f-6cd8-4af5-8fa9-6a00f47c9694)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/af0d8276-2211-471d-bb15-ea5e625b3d98)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/e95556f1-77ba-458f-afd1-04a7ae8df547)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/c2f8761f-0abf-497d-86f5-4754e4093bbe)
+
