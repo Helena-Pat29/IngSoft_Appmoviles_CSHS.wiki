@@ -14,4 +14,8 @@ adb install app-debug.apk
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/f5ab0621-7bda-4258-84a0-b36ab3182160)
 
+Luego de haberlo instalado, se ejecuta el siguiente comando para iniciar la prueba con 100 eventos igualmente distribuidos:
 
+adb shell monkey -p com.example.vynils -v 100
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/17ed4e33-be7a-4f45-8201-61d8aae5b4f4)
