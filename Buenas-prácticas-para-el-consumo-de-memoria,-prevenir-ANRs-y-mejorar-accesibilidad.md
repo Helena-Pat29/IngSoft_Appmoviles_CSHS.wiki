@@ -32,3 +32,5 @@ De acuerdo con la estrategia formulada por el equipo se determinó que la implem
 
 
 ## Mejoras a Accesibilidad
+
+[Reporte Accesibilidad, Análisis y Correcciones](Reporte-del-Análisis-de-Accesibilidad-de-la-Aplicación)
