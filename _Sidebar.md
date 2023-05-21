@@ -42,7 +42,7 @@
 * [Estrategia de Pruebas]()
 * [Reflexión de la estimación de la iteración 2](Reflexión-de-estimación-de-iteración-2)
 ### Artefactos de prueba
-* [Inventario]()
+* [Inventario](Inventario-Pruebas-Iteración-3)
 * [Script/Casos de prueba en Espresso]()
 * [Pruebas de reconocimiento aleatorias]()
 * [Pruebas de reconocimiento de exploración sistemática](Pruebas-de-reconocimiento-de-exploración-sistemática)
