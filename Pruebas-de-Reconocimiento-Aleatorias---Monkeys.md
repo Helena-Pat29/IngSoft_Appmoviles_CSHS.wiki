@@ -35,5 +35,3 @@ adb shell monkey -p com.example.vynils -v 100
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/a4b1f476-789b-4a10-ae74-59350393be60)
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/b5690f6a-b761-4d3b-b405-821ce86d497e)
-
-## Conclusiones
