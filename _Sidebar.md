@@ -48,7 +48,7 @@
 * [Pruebas de reconocimiento de exploración sistemática](Pruebas-de-reconocimiento-de-exploración-sistemática)
 * [Reporte del Perfilamiento de la Aplicación](Reporte-de-perfilamiento-de-la-aplicación_Iteración-3)
 * [Reporte del Análisis de Accesibilidad de la Aplicación](Reporte-del-Análisis-de-Accesibilidad-de-la-Aplicación)
-* [Reportes de defectos]()
+* [Reportes de defectos](Reporte-Defectos-Sprint-3)
 * [Análisis de desempeño]()
 * [Código de las historias de la iteración]()
 * [Retrospectiva]()
