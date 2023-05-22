@@ -44,7 +44,7 @@
 ### Artefactos de prueba
 * [Inventario](Inventario-Pruebas-Iteración-3)
 * [Script/Casos de prueba en Espresso]()
-* [Pruebas de reconocimiento aleatorias](Pruebas-de-Reconocimiento-Aleatorias-Monkeys)
+* [Pruebas de reconocimiento aleatorias](Pruebas-de-Reconocimiento-Aleatorias---Monkeys)
 * [Pruebas de reconocimiento de exploración sistemática](Pruebas-de-reconocimiento-de-exploración-sistemática)
 * [Reporte del Perfilamiento de la Aplicación](Reporte-de-perfilamiento-de-la-aplicación_Iteración-3)
 * [Reporte del Análisis de Accesibilidad de la Aplicación](Reporte-del-Análisis-de-Accesibilidad-de-la-Aplicación)
