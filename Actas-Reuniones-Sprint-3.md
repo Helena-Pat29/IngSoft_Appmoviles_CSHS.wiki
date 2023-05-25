@@ -1,2 +1,2 @@
 - Acta reunión Semana 7: [Acta reunión semana 7](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/2acc90125f1eca6260cde565156abeb04fcf7830/documentacion/Acta%20reuni%C3%B3n%20de%20equipo%20semana%207.docx)
-- Acta reunión Semana 8: [Acta reunión semana 8]()
+- Acta reunión Semana 8: [Acta reunión semana 8](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/02fc5a2dbeb73d2f4a7b763e65e91795dea83df6/documentacion/Acta%20reuni%C3%B3n%20de%20equipo%20semana%208.docx)
