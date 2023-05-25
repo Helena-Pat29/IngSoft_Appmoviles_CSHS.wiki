@@ -17,7 +17,7 @@
 * [Reportes de defectos](Reporte-de-defectos)
 * [Código de las historias de la iteración](Código-de-las-Historias-de-la-Iteración)
 * [Retrospectiva](Retrospectiva-Sprint-1)
-* [Burndown Chart](Burndown-Chart-Sprint-1)
+* [Burndown Chart 1](Burndown-Chart-Sprint-1)
 ## Sprint 2
 * [APK Iteración 2](APK-Sprint-2)
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-2)
@@ -32,7 +32,7 @@
 * [Reportes de defectos](Reporte-Defectos-Sprint-2)
 * [Código de las historias de la iteración](Código-de-las-historias-de-la-iteración-2)
 * [Retrospectiva](Retrospectiva-Sprint-2)
-* [Burndown Chart](Burndown-Chart-Sprint-2)
+* [Burndown Chart 2](Burndown-Chart-Sprint-2)
 ## Sprint 3
 * [APK Iteración 3](APK-Sprint-3)
 * [Actas de reunión de equipo](Actas-reuniones-Sprint-3)
