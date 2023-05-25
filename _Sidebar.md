@@ -43,7 +43,7 @@
 * [Reflexión de la estimación de la iteración 2](Reflexión-de-estimación-de-iteración-2)
 ### Artefactos de prueba
 * [Inventario](Inventario-Pruebas-Iteración-3)
-* [Script/Casos de prueba en Espresso]()
+* [Script/Casos de prueba en Espresso](Casos-de-prueba-en-Espresso-Sprint-3)
 * [Pruebas de reconocimiento aleatorias](Pruebas-de-Reconocimiento-Aleatorias---Monkeys)
 * [Pruebas de reconocimiento de exploración sistemática](Pruebas-de-reconocimiento-de-exploración-sistemática)
 * [Reporte del Perfilamiento de la Aplicación](Reporte-de-perfilamiento-de-la-aplicación_Iteración-3)
