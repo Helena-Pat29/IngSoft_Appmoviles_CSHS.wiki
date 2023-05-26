@@ -42,7 +42,7 @@ A continuación se presentan los resultados de la ejecución del Accessibility S
 
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/d694045d-4e67-41fb-89e4-adb19bc377b2)
 
-Revisión de las sugerencias.
+# Revisión de las sugerencias.
 
 El Accessibility Scanner reporta que todas las unidades de tamaño de los textos en el toolbar de la aplicación están definidos con unidades dp y sugiere cambiar estas unidades a sp. Se revisó cada una de las configuraciones de los toolbar de la aplicación para las distintas actividades y se identificó que las unidades de tamaño del texto usadas actualmente son sp por lo que se concluye que el Scanner puede estar interpretando las unidades de altura del toolbar en el diagnóstico y no realmente la medida del texto.
 
@@ -55,7 +55,7 @@ El Accessibility Scanner reporta que todas las unidades de tamaño de los textos
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/c414cbc0-bf94-46e7-be38-52744ed04df5)
 
 
-
+El segundo tipo de sugerencia estaba asociada a la falta de 
 
 
 
