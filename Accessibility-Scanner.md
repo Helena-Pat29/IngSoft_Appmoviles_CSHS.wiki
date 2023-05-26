@@ -55,7 +55,9 @@ El Accessibility Scanner reporta que todas las unidades de tamaño de los textos
 ![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/c414cbc0-bf94-46e7-be38-52744ed04df5)
 
 
-El segundo tipo de sugerencia estaba asociada a la falta de 
+El segundo tipo de sugerencia estaba asociada a la falta de etiquetas que puedan ser interpretadas por Screen Readers. Esta sugerencia fue realizada para las dos listas desplegables disponibles en la actividad de Crear Album. Por lo anterior se agregó el atributo de tipo labelFor para estas dos listas como se muestra a continuación:
+
+
 
 
 
