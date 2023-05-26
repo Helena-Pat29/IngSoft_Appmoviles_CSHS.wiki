@@ -58,6 +58,16 @@ El Accessibility Scanner reporta que todas las unidades de tamaño de los textos
 El segundo tipo de sugerencia estaba asociada a la falta de etiquetas que puedan ser interpretadas por Screen Readers. Esta sugerencia fue realizada para las dos listas desplegables disponibles en la actividad de Crear Album. Por lo anterior se agregó el atributo de tipo labelFor para estas dos listas como se muestra a continuación:
 
 
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/8a0954c8-0686-4e87-a3cc-59297b79af98)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/91a42648-4026-4618-9742-2e9c4e16c2c2)
+
+Finalmente, existe una sugerencia asociada a la descripción del icóno de flecha usado por las dos listas desplegables de la vista Crear Album. Teniendo en consideración dicha sugerencia se incluyó el atributo contentDescription en cada uno de estos iconos como se muestra a continuación:
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/780feb4a-4f82-41ca-8420-de4f6f620003)
+
+![image](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/assets/111322573/691ef6fe-10e1-4f97-91f2-1abcdd11701e)
+
 
 
 
