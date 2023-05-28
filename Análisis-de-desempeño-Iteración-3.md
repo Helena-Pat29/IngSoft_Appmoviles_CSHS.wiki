@@ -2,3 +2,23 @@
 
 [Reportes de Perfilamiento](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/wiki/Reporte-de-perfilamiento-de-la-aplicaci%C3%B3n_Iteraci%C3%B3n-3)
 
+Los resultados presentados en la tabla de Allocations permiten evidenciar una disminución en el Allocations Total Count registrado en los 5 escenarios valorados.
+
+Las siguientes son algunas de las mejoras de desempeño identificadas después de realizar las microoptimizaciones:
+
+* Reducción en el uso de memoria en la Actividad Album Details.
+* Reducción en la utilización de CPU en la Actividad Albums List.
+* Reducción en la utilización de CPU en la Actividad Album Details.
+* Reducción en el uso de memoria en la Actividad Artists List.
+* Reducción en la utilización de CPU en la Actividad Artists List.
+* Reducción en la utilización de CPU en la Actividad Artists Deatils.
+* Reducción en el uso de memoria en la Actividad Collectionists List.
+* Reducción en el uso de memoria en la Actividad Collectionists Details.
+
+
+
+Reducción del Uso de CPU para : detalle album, Artist list, 
+
+Reducción en el uso de utilización de memoría: Listar artist y artist Detail
+
+
