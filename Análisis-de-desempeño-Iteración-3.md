@@ -4,7 +4,7 @@
 
 Los resultados presentados en la tabla de Allocations permiten evidenciar una disminución en el Allocations Total Count registrado en los 5 escenarios valorados.
 
-Las siguientes son algunas de las mejoras de desempeño identificadas después de realizar las microoptimizaciones:
+Adicionalmente, las siguientes son algunas de las mejoras de desempeño identificadas después de realizar las microoptimizaciones:
 
 * Reducción en el uso de memoria en la Actividad Album Details.
 * Reducción en la utilización de CPU en la Actividad Albums List.
