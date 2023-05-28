@@ -14,11 +14,10 @@ Las siguientes son algunas de las mejoras de desempeño identificadas después d
 * Reducción en la utilización de CPU en la Actividad Artists Deatils.
 * Reducción en el uso de memoria en la Actividad Collectionists List.
 * Reducción en el uso de memoria en la Actividad Collectionists Details.
+* Reducción en la utilización de CPU en la Actividad Collecionists List.
+* Reducción en el uso de memoria en la Actividad Create Prize.
+* Reducción en la utilización de CPU en la Actividad Create Prize.
 
 
-
-Reducción del Uso de CPU para : detalle album, Artist list, 
-
-Reducción en el uso de utilización de memoría: Listar artist y artist Detail
 
 
