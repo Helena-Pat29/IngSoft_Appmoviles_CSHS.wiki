@@ -1,3 +1,3 @@
 A continuación, se presenta el documento del reporte del perfilamiento de la aplicación. Se sugiere descargarlo para su revisión. El archivo está en formato .pdf
 
-- [Reporte de perfilamiento de la aplicación Iteración 3](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/6ffd91898ba078893d393e48cf9d7c33ee72eb52/documentacion/Reporte%20de%20Perfilamiento%20de%20la%20Applicaci%C3%B3n_Iteraci%C3%B3n3.pdf)
+- [Reporte de perfilamiento de la aplicación Iteración 3](https://github.com/Helena-Pat29/IngSoft_Appmoviles_CSHS/blob/0601425d6b7761de5355cae6e4ac561b42a0a116/documentacion/Reporte%20de%20Perfilamiento%20de%20la%20Applicaci%C3%B3n%20V2.pdf)
